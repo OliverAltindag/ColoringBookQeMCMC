@@ -1,6 +1,6 @@
 # Block-decomposed quantum-enhanced lattice annealing
 
-Companion software for *Adaptive Spatially Parallelizable Quantum-Enhanced Lattice Annealing*. The package simulates quantum-enhanced Markov chain Monte Carlo (QeMCMC) proposals on blocks of a periodic three-dimensional Edwards–Anderson spin glass. It uses NumPy to evolve each block's statevector and applies a Metropolis acceptance test during cooling.
+Companion software for *Spatially Parallelizable Block-Decomposed Quantum-Enhanced Markov Chain Monte Carlo*. The package simulates quantum-enhanced Markov chain Monte Carlo (QeMCMC) proposals on blocks of a periodic three-dimensional Edwards–Anderson spin glass. It uses NumPy to evolve each block's statevector and applies a Metropolis acceptance test during cooling.
 
 ## Run a small example
 
