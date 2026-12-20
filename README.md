@@ -15,7 +15,7 @@ This example anneals 64 spins using blocks of at most two qubits. The run writes
 
 ## Relation to the paper
 
-The paper and this package uses greedy DSATUR on the block conflict graph. The two procedures give the same color count for every shape in the study. The software runs the block annealer. The paper also reports a separate single-spin Metropolis control.
+The paper and this package uses greedy DSATUR on the block conflict graph. The software runs the block annealer. Additionally, the paper also reports a separate single-spin Metropolis and matched uniform-block Metropolis control.
 
 | Block-annealing parameter | Value used in the study |
 | --- | --- |
